@@ -1,1 +1,63 @@
-/* You can add global styles to this file, and also import other style files */
+/* Smooth font + background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f1f5f9;
+  }
+  
+  /* Center content nicely */
+  main {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  /* Card style */
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    animation: fadeIn 0.6s ease-in-out;
+  }
+  
+  /* Button style */
+  button {
+    background: #38bdf8;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+    background: #0ea5e9;
+  }
+  
+  /* Input style */
+  input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+  }
+  
+  /* Fade animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
